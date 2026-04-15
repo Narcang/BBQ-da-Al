@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gioco Zombie - Staff</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="staff-theme">
+    <main class="container">
+      <section class="card">
+        <h1>Pannello Staff</h1>
+
+        <form id="staff-login" class="stack">
+          <label for="password">Password staff</label>
+          <input id="password" name="password" type="password" required />
+          <button type="submit">Accedi</button>
+        </form>
+
+        <div id="staff-area" class="hidden">
+          <div class="row">
+            <p><strong>Infetti:</strong> <span id="infected-count">0</span></p>
+            <p><strong>Totali:</strong> <span id="total-count">0</span></p>
+          </div>
+          <div class="row">
+            <button id="refresh-btn">Aggiorna</button>
+            <button id="reset-btn" class="danger">Reset fine partita</button>
+            <button id="logout-btn">Logout</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nome</th>
+                  <th>Stato</th>
+                  <th>Quando</th>
+                </tr>
+              </thead>
+              <tbody id="players-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <p id="staff-msg" class="msg"></p>
+      </section>
+
+      <p class="footer-link">
+        <a href="/index.html">Torna area giocatore</a>
+      </p>
+    </main>
+
+    <script src="/staff.js"></script>
+  </body>
+  </html>

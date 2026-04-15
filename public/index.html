@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gioco Infezione - Giocatore</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="player-theme">
+    <main class="container">
+      <section class="card">
+        <h1>Modalita Infezione</h1>
+        <p class="muted">Registrati e usa il pulsante solo quando vieni infettato.</p>
+
+        <form id="register-form" class="stack">
+          <label for="name">Nome giocatore</label>
+          <input id="name" name="name" type="text" maxlength="60" required placeholder="Es. Luca Rossi" />
+          <button type="submit">Registrami</button>
+        </form>
+
+        <div id="player-area" class="stack hidden">
+          <p><strong>Giocatore:</strong> <span id="player-name"></span></p>
+          <p>
+            <strong>Stato:</strong>
+            <span id="status-pill" class="pill">Sano</span>
+          </p>
+          <button id="infect-btn" class="danger">Sono infetto</button>
+          <p class="small muted">Che stupido</p>
+          <p class="small muted">Attenzione: questa azione e irreversibile per il giocatore.</p>
+        </div>
+
+        <p id="msg" class="msg"></p>
+      </section>
+
+      <p class="footer-link">
+        Sei staff? <a href="/staff.html">Apri pannello staff</a>
+      </p>
+    </main>
+
+    <script src="/player.js?v=2"></script>
+  </body>
+  </html>

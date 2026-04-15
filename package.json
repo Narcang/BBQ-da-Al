@@ -1,0 +1,15 @@
+{
+  "name": "zombie-infection-site",
+  "version": "1.0.0",
+  "description": "Simple mobile-first infection tracker (Vercel + Supabase)",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
